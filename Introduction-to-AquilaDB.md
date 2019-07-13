@@ -14,7 +14,7 @@ Execute below commands in your terminal to make `GRPC` available in your system.
 
 #### Import grpc, proto etc
 
-You need to copy `vecdb_pb2.py` and `vecdb_pb2_grpc.py` files from `<AquilaDb source directory>/src/proto` to the working directory to make sure below imports will work.
+You need to copy `vecdb_pb2.py` and `vecdb_pb2_grpc.py` files from `<AquilaDb source directory>/src/test` to the working directory to make sure below imports will work.
 
 
 ```python
