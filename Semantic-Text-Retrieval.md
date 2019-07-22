@@ -1,5 +1,7 @@
 # Efficient Semantic Text Retrieval with Google's Universal Sentence Encoder and AquilaDB
 
+_**Download Jupyter notebook [here](https://github.com/a-mma/AquilaDB-Examples/tree/master/QnA_with_USE)**_
+
 
 In this tutorial, we are going to look at how AquilaDB vector database can help in efficient Semantic Retrieval with Google's Universal Sentence Encoder (USE).
 
@@ -68,7 +70,7 @@ print(generate_embeddings(test_messages))
 As you can see above, we were able to encode out random texts into corresponding sentance embedding with `USE`.
 
 ### Let's load actual data
-We will be loading some text from a text file. This is a small wiki article set in plain text format.
+We will be loading some text from a [text file](https://github.com/a-mma/AquilaDB-Examples/blob/master/QnA_with_USE/article_set.txt?raw=true). This is a small wiki article set in plain text format.
 
 
 ```python
