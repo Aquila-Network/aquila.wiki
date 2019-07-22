@@ -1,5 +1,8 @@
 # Introduction to AquilaDB with MNIST and Python
 
+_**Download Jupyter notebook [here](https://github.com/a-mma/AquilaDB-Examples/tree/master/MNIST_example)**_
+
+
 To get started, you need docker installed already in your system and run [ammaorg/aquiladb](https://hub.docker.com/r/ammaorg/aquiladb) docker container. [Here](https://github.com/a-mma/AquilaDB#usage) are the setup instructions.
 
 ### setup GRPC helper functions
