@@ -5,7 +5,7 @@ In this tutorial, we are going to look at how AquilaDB vector database can help 
 
 This tutorial is following the same idea as described [in latest post on Universal Sentence Encoder at Google AI blog](https://ai.googleblog.com/2019/07/multilingual-universal-sentence-encoder.html). We encourage you to read that blog before proceeding. Because it is very useful to get a context on what we are going to do below.
 
-[NOTE] One difference in this tutorial is that, we will be using a model which is different from the one mentioned in the blog post. We use `universal-sentence-encoder-large` which belongs to the same `USE` family. We started out this tutorial with an intention to use `USE-QA module`. But it requires a python module `tf_sentencepiece` with which many users face issues while importing. We don't want you to get stuck while learning about AquilaDB just because of that. So we use a different model and wait until `tf_sentencepiece` issue get resolved. Anyway, the idea explained here is the very same for all models in `USE` family. We will surely update this tutorial once it is okay to do so.
+> One difference in this tutorial is that, we use `universal-sentence-encoder-large` which belongs to the same `USE` family for simplicity in explanation. The idea explained here is the very same for all models in `USE` family.
 
 This is an image taken from that blog post. A recommended pipeline for textual similarity. `AquilaDB` will cover `pre-encoded Candidates` data store and `ANN search` modules in this pipeline. Cool.. Right?
 
