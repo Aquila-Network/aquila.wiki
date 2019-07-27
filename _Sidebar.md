@@ -4,6 +4,8 @@
 
 [Semantic Text Retrieval](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
 # Quick references
+[![discord chatroom for discussions](https://www.freeiconspng.com/minicovers/flat-discord-material-like-icon--2.png)](https://discord.gg/5YP7zHS)
+
 **AquilaDB source code:** https://github.com/a-mma/AquilaDB
 
 **Documentation:** https://github.com/a-mma/AquilaDB/wiki
