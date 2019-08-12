@@ -3,6 +3,8 @@
 [Get Started](https://github.com/a-mma/AquilaDB/wiki/Introduction-to-AquilaDB)
 
 [Semantic Text Retrieval](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
+
+[Multi-Model Search](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)
 # Quick references
 [![discord chatroom for discussions](https://www.freeiconspng.com/minicovers/flat-discord-material-like-icon--2.png)](https://discord.gg/5YP7zHS)
 
