@@ -1,5 +1,8 @@
 # Perform Direct and Reverse image search like Google Images
 
+_**Download Jupyter notebook [here](https://github.com/a-mma/AquilaDB-Examples/tree/master/2way_image_search)**_
+
+
 In this tutorial, we will be looking at how multi-model search can be done in AquilaDB. We will build a tool similar to Google Image search and we will be performing direct (text to image) and reverse (image to image) search with the help of two pretrained models - one is for text and the other one for image.
 
 To make things faster and easier, will be using a `Fasttext` model for sentance embedding and a `MobileNet` model for image encoding.
