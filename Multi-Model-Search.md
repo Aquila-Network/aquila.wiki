@@ -1,4 +1,4 @@
-# Direct and Reverse image search like Google Images
+# Perform Direct and Reverse image search like Google Images
 
 In this tutorial, we will be looking at how multi-model search can be done in AquilaDB. We will build a tool similar to Google Image search and we will be performing direct (text to image) and reverse (image to image) search with the help of two pretrained models - one is for text and the other one for image.
 
