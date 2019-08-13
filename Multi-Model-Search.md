@@ -5,15 +5,16 @@ _**Download Jupyter notebook [here](https://github.com/a-mma/AquilaDB-Examples/t
 
 In this tutorial, we will be looking at how multi-model search can be done in AquilaDB. We will build a tool similar to Google Image search and we will be performing direct (text to image) and reverse (image to image) search with the help of two pretrained models - one is for text and the other one for image.
 
-To make things faster and easier, will be using a `Fasttext` model for sentance embedding and a `MobileNet` model for image encoding.
+To make things faster and easier, will be using a `Fasttext` model for sentence embedding and a `MobileNet` model for image encoding.
 
-This tutorial will be fast and will skim some unwanted details in code. If you find it hard to follow, please refer previous tutorials where we take more time to discuss those details in the code.
+This tutorial will be fast and will skim some unwanted details in code. If you find it hard to follow, please refer to previous tutorials where we take more time to discuss those details in the code.
 
 So, Let's begin..
 
+
 ### Prerequisites
 
-Install and import all required python librarries (we will be installing & importing AquilaDb library later).
+Install and import all required python libraries (we will be installing & importing AquilaDb library later).
 
 
 ```python
@@ -34,9 +35,9 @@ import fasttext as ft
 ```
 
 
-### Load Flicker30k images dataset
+### Load Flickr30k images dataset
 
-You need to download [Flickr Image captioning dataset](https://www.kaggle.com/hsankesara/flickr-image-dataset) and extract it to a convinient location. We have extracted it into a directory `./flickr30k_images/` which is in the same directory as this notebook.
+You need to download [Flickr Image captioning dataset](https://www.kaggle.com/hsankesara/flickr-image-dataset) and extract it to a convenient location. We have extracted it into a directory `./flickr30k_images/` which is in the same directory as this notebook.
 
 Load results.csv file as a Pandas dataframe - which contains all the captions along with file names of each image.
 
@@ -50,10 +51,10 @@ image_descriptions = image_descriptions[selected_columns]
 
 ### Train and load Fasttext Model
 
-Now let's quickly build a Fasttext language model from the raw comments that we have. 
+Now let's quickly build a Fasttext language model from the raw comments that we have.
 
 To make things easy, we already have extracted all the comments from the CSV file to a text file - `results.txt`.
-Let's train the Fasttext model on our data in skipgram unsupervised mode.
+Let's train the Fasttext model on our data in skip-gram unsupervised mode.
 
 
 ```python
@@ -72,11 +73,11 @@ fasttext_model = ft.load_model("ftxt_model.bin")
 ​    
 
 
-Verify that the model encodes the semantic information for different words properly. 
+Verify that the model encodes the semantic information for different words properly.
 
-Note that, fasttext is not good for encoding semantic information for sentances. We are using it here, because we expect the user to search images by giving importance to the words - resulting each object in the image rather than the overall context of the image. 
+Note that, fasttext is not good for encoding semantic information for sentences. We are using it here, because we expect the user to search images by giving importance to the words - resulting each object in the image rather than the overall context of the image.
 
-In case you wanted semantic sentance based retrieval, feel free to use better language models (slower than Fasttext) like Universal Sentance Encoder. We have a tutorial on that [over here](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval).
+In case you wanted semantic sentence based retrieval, feel free to use better language models (slower than Fasttext) like Universal Sentence Encoder. We have a tutorial on that [over here](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval).
 
 
 ```python
@@ -116,7 +117,7 @@ In case you wanted semantic sentance based retrieval, feel free to use better la
     racquet 0.71034
     Query word? 
 
-Just in case you wonder how we generate sentance embedding from Fasttext, here's a one-liner to do that.
+Just in case you wonder how we generate sentence embedding from Fasttext, here's a one-liner to do that.
 
 
 ```python
@@ -266,9 +267,9 @@ def get_image_encodings(batch, module):
 
 
 ```python
-# helper function to embed images and comments in a dataframe and return numpy metrices
-# this function will iterate through a dataframe, which contains image file names in one column and 
-# comments in another column and will generate seperate matrices for images and comments.
+# helper function to embed images and comments in a dataframe and return numpy matrices
+# this function will iterate through a dataframe, which contains image file names in one column and
+# comments in another column and will generate separate matrices for images and comments.
 # row order of these matrices matters because same row index in both matrices represent related image and comments.
 def embed_all(df, w, h):
     img_arr = []
@@ -301,7 +302,7 @@ plt.imshow(img_emb[2])
 ![png](https://user-images.githubusercontent.com/19545678/62862204-09f3fa00-bd23-11e9-88d6-d8ff52ffec20.png)
 
 
-In ablove steps, we have embedded text data with Fasttext. Image data still need to be encoded. To keep the CPU and RAM away from exploding, we decided to do it in batches, before sending them to AquilaDB.
+In above steps, we have embedded text data with Fasttext. Image data still need to be encoded. To keep the CPU and RAM away from exploding, we decided to do it in batches, before sending them to AquilaDB.
 
 But just in case you wonder how an image can be encoded, here is a one-liner for that:
 
@@ -353,9 +354,9 @@ v2long = [0, 0, 0, 0, 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 
 #### Filter vector padding
 
-If you have more than 4 models, we highly recommend you to use a better Machine Learning model that combine all of these and then use `Positional Padding`. But, ofcause there might be requirements apart from that, then use this method.
+If you have more than 4 models, we highly recommend you to use a better Machine Learning model that combine all of these and then use `Positional Padding`. But, of course there might be requirements apart from that, then use this method.
 
-Cosider designing filter vectors for each model. For example, we have two models M1 and M2. And these models generate vectors v1 and v2. Then, design two filter vectors f1 and f2 as, 
+Consider designing filter vectors for each model. For example, we have two models M1 and M2. And these models generate vectors v1 and v2. Then, design two filter vectors f1 and f2 as,
 
 f1 = [0, 0, 0, 0, 0, 0, ........ n items]
 
@@ -464,7 +465,7 @@ for ndx in range(vstart, vend, blen):
 
 ### Show off final results
 
-Yeah, we have indexed all our images and texts in AquilaDB. Now it's time ro retrieve them either by text search or by image search.
+Yeah, we have indexed all our images and texts in AquilaDB. Now it's time to retrieve them either by text search or by image search.
 
 #### search images by text
 
