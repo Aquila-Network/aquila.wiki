@@ -190,3 +190,6 @@ print(query_nn('what are the subfamilies of duck')[0]['doc']['text'])
 
 
 That's all for this tutorial. Thanks, happy hacking..!
+
+
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)**
