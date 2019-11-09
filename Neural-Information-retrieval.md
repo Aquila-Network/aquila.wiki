@@ -25,3 +25,5 @@ As of current AquilaDB release features, you can build **[Neural Information Ret
   * https://www.coursera.org/lecture/ml-foundations/examples-of-document-retrieval-in-action-CW25H
   * https://www.coursera.org/lecture/intro-to-deep-learning/autoencoders-101-QqBOa
 * Note that, the idea of information retrieval applies not only to text data but for any data. All you need to do is, encode any source datatype to a dense vector with deep neural networks.
+
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Technology)**
