@@ -1,8 +1,12 @@
-Welcome to the AquilaDB wiki!
-We are working hard on documentation to get you more interested in AquilaDB. 
+# AquilaDB
+AquilaDB is a drop-in solution for data scientists and Machine Learning engineers to do Neural Information retrieval. It thus becomes the muscle memory of your Machine Learning applications. 
 
-Currently, we have a [get started guide](https://github.com/a-mma/AquilaDB/wiki/Introduction-to-AquilaDB) available for you, where you will learn the basics.
+AquilaDB at its core is a vector and document database that is easy to set up with docker and start indexing your feature vectors within minutes. AquilaDB exposes GRPC API endpoint through which you can index vectors along with JSON metadata and perform k-NN retrieval of these documents later on. Use your favorite programming language and establish a fast communication channel with AquilaDB.
 
-We also have [prepared a document](https://docs.google.com/document/d/1bT2_9FQIxQpx_rdYbkTukn_DJRi_haVK_ixTf8uTaDE/edit?usp=sharing) to get anyone interested to contribute, immediately started with AquilaDB.
+We currently have a Numpy friendly Python client to abstract GRPC communication with an AquilaDB instance away to help you not worry about the details of communication. We also have a Node JS client in progress.
 
-Feel free to **try**, **tweak** and **break**. Also, don't forget to **report any issues**. 
+As of the current development status, AquilaDB can be used as a standalone database. We currently have the development progressing to enable Couch Replication protocol to let AquilaDB clusters to be deployed in a network as decentralized nodes. This will also allow AquilaDB to talk and replicate with any other CouchDB and variants like IBM Cloudant and Couchbase.
+
+In the future, we're planning to take AquilaDB to support IPFS storage and do protocol-agnostic replication with libp2p. We want Machine Learning and Information retrieval to be easy and native to the Web 3.0 as we progress.
+
+For more details on the development of milestones and contribution guides, please visit the [contribute]() section.
