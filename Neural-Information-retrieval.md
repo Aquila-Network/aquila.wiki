@@ -9,3 +9,19 @@ Traditional Information Retrieval systems required problem-specific feature engi
 With pre-trained Deep Learning models, it is now an easy task. All you need to do is, encode each data you have with a pre-trained ML model into its latent vector and send it to AquilaDB along with the metadata description of that vector. Once you have done indexing enough data, you can send your query vector to AquilaDB to retrieve similar vectors along with their metadata. This way, you get a highly flexible system that exposes a unified API interface for all kinds of data.
 
 ![neural information retrieval process](https://user-images.githubusercontent.com/19545678/68528845-fa824e00-031d-11ea-8988-04299ec37d54.png)
+
+# Learn more
+We have started meeting developers and do small talks on AquilaDB. Here are the slides that we use on those occasions: http://bit.ly/AquilaDB-slides 
+
+As of current AquilaDB release features, you can build **[Neural Information Retrieval](https://www.microsoft.com/en-us/research/uploads/prod/2017/06/INR-061-Mitra-neuralir-intro.pdf)** applications out of the box without any external dependencies. Here are some useful links to learn more about it and start building:
+
+* These use case examples will give you an understanding of what is possible and what not: https://github.com/a-mma/AquilaDB/wiki
+* Microsoft published a paper and youtube video on this to onboard anyone interested: 
+  * paper: https://www.microsoft.com/en-us/research/uploads/prod/2017/06/INR-061-Mitra-neuralir-intro.pdf
+  * video: https://www.youtube.com/watch?v=g1Pgo5yTIKg
+* Embeddings for Everything: Search in the Neural Network Era: https://www.youtube.com/watch?v=JGHVJXP9NHw
+* Autoencoders are one such deep learning algorithms that will help you to build semantic vectors - foundation for Neural Information retrieval. Here are some links to Autoencoders based IR:
+  * go to chapter 15 in this link: https://www.cs.toronto.edu/~hinton/coursera_lectures.html
+  * https://www.coursera.org/lecture/ml-foundations/examples-of-document-retrieval-in-action-CW25H
+  * https://www.coursera.org/lecture/intro-to-deep-learning/autoencoders-101-QqBOa
+* Note that, the idea of information retrieval applies not only to text data but for any data. All you need to do is, encode any source datatype to a dense vector with deep neural networks.
