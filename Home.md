@@ -11,4 +11,4 @@ In the future, we're planning to take AquilaDB to support IPFS storage and do pr
 
 For more details on the development of milestones and contribution guides, please visit the [contribute]() section.
 
-**[next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
