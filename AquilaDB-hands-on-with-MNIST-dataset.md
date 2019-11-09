@@ -280,4 +280,4 @@ for doc in nearest_docs_result:
 
 That's all for this tutorial. Thanks, happy hacking..!
 
-**[Next](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)**
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)**
