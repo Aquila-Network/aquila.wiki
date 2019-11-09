@@ -1,1 +1,1 @@
-![AquilaDB Architecture](https://user-images.githubusercontent.com/19545678/68526846-17ab2280-0306-11ea-9cd2-3bc6a545550e.png)
+![AquilaDB Architecture](https://user-images.githubusercontent.com/19545678/68526888-b172cf80-0306-11ea-86cd-55a17050dfa3.png)
