@@ -10,3 +10,5 @@ As of the current development status, AquilaDB can be used as a standalone datab
 In the future, we're planning to take AquilaDB to support IPFS storage and do protocol-agnostic replication with libp2p. We want Machine Learning and Information retrieval to be easy and native to the Web 3.0 as we progress.
 
 For more details on the development of milestones and contribution guides, please visit the [contribute]() section.
+
+**[next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
