@@ -1,0 +1,1 @@
+![AquilaDB Architecture](https://user-images.githubusercontent.com/19545678/68526846-17ab2280-0306-11ea-9cd2-3bc6a545550e.png)
