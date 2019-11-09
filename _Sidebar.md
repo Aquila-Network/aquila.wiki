@@ -3,8 +3,18 @@
 [Neural Information Retrieval](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)
 
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
+
+[Install AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)
+
+[Default Configuration](https://github.com/a-mma/AquilaDB/wiki/Default-Configuration)
+
+[Run AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Run-AquilaDB)
+
+[Client API reference](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)
 # Tutorials
-[Get Started](https://github.com/a-mma/AquilaDB/wiki/Introduction-to-AquilaDB)
+[Get Started](https://github.com/a-mma/AquilaDB/wiki/Get-started-with-AquilaDB)
+
+[Hands on with MNIST](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-hands-on-with-MNIST-dataset)
 
 [Semantic Text Retrieval](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
 
