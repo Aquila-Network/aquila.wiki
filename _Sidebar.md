@@ -1,4 +1,8 @@
 [Home](https://github.com/a-mma/AquilaDB/wiki)
+# Documentation
+[Neural Information Retrieval](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)
+
+[AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
 # Tutorials
 [Get Started](https://github.com/a-mma/AquilaDB/wiki/Introduction-to-AquilaDB)
 
