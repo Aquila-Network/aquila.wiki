@@ -11,4 +11,11 @@ In the future, we're planning to take AquilaDB to support IPFS storage and do pr
 
 For more details on the development of milestones and contribution guides, please visit the [contribute]() section.
 
+### Media
+Video: 
+[<img alt="introduction to Neural Information retrieval with AquilaDB" src="http://img.youtube.com/vi/-VYpjpLXU5Q/0.jpg" width="300" />](http://www.youtube.com/watch?v=-VYpjpLXU5Q)
+
+Slides: [<img alt="introduction to Neural Information retrieval with AquilaDB" src="https://user-images.githubusercontent.com/19545678/68539883-f56ddf00-03af-11ea-8ed6-6b6d43c6d510.png" width="300" />](http://bit.ly/faya-slideshare)
+
+
 **[Next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
