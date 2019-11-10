@@ -1,5 +1,6 @@
 # Get started with AquilaDB
 ### Python Example:
+This is a quite minimal code to give you an idea of how AquilaDB client-side code should be skeletoned. When building actual projects, all you need to do is beef up this code structure to include your real data and use case. In the following pages, we will show you multiple real-world use cases, where you will see how this same code structure is followed (gRPC and Python examples are included) to perform Neural Information retrieval tasks.
 
 ```
 # import AquilaDB client
