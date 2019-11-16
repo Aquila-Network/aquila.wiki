@@ -955,3 +955,5 @@ render_images(search_by_image(q_im_file, im_width, im_height, module))
 
 
 That's all for this tutorial. Thanks, happy hacking..!
+
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
