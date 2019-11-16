@@ -1,5 +1,3 @@
-# Client API reference
-
 ## gRPC
 Available RPC services:
 
