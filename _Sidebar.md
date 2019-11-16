@@ -1,27 +1,27 @@
 [Introduction](https://github.com/a-mma/AquilaDB/wiki)
-# Documentation
+# How-To Guides
+[Install AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)
+
+[Modify default Configuration](https://github.com/a-mma/AquilaDB/wiki/Default-Configuration)
+
+[Run AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Run-AquilaDB)
+# Tutorials
+[Do your first vector search](https://github.com/a-mma/AquilaDB/wiki/Get-started-with-AquilaDB)
+
+[Search similar images in MNIST dataset](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-hands-on-with-MNIST-dataset)
+
+[Search text by its meaning](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
+
+[Toy Google reverse image search](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)
+# Concepts
 [Neural Information Retrieval](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)
 
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
-
-[Install AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)
-
-[Default Configuration](https://github.com/a-mma/AquilaDB/wiki/Default-Configuration)
-
-[Run AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Run-AquilaDB)
-
+# References
 [Client API reference](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)
-# Tutorials
-[Get Started](https://github.com/a-mma/AquilaDB/wiki/Get-started-with-AquilaDB)
-
-[Hands on with MNIST](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-hands-on-with-MNIST-dataset)
-
-[Semantic Text Retrieval](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
-
-[Multi-Model Search](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)
-# Quick references
-[![discord chatroom for discussions](https://www.freeiconspng.com/minicovers/flat-discord-material-like-icon--2.png)](https://discord.gg/5YP7zHS)
-
+# Support
+[![discord chatroom for discussions](https://www.freeiconspng.com/minicovers/flat-discord-material-like-icon--2.png)](https://discord.gg/5YP7zHS)**Chat with developers and community members**
+# Metadata
 **AquilaDB source code:** https://github.com/a-mma/AquilaDB
 
 **Documentation:** https://github.com/a-mma/AquilaDB/wiki
