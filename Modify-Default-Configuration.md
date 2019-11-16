@@ -1,4 +1,4 @@
-# Default Configuration
+# Modify Default Configuration
 
 AquilaDB is fully customizable with a single configuration file. AquilaDB when deployed, will by default look for [`src/DB_config.yml`](https://github.com/a-mma/AquilaDB/blob/develop/src/DB_config.yml) file to configure itself. This configuration file can be modified before building your docker image. Here is an example of a configuration file:
 
