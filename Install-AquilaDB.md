@@ -40,4 +40,4 @@ pip install aquiladb
 ### Node JS
 [(development in progress)](https://github.com/a-mma/AquilaDB-NodeJS)
 
-**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Default-Configuration)**
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Modify-Default-Configuration)**
