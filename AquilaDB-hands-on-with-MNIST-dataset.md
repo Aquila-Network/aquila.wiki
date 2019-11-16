@@ -1,5 +1,3 @@
-# AquilaDB hands on with MNIST and Python
-
 _**Download Jupyter notebook [here](https://github.com/a-mma/AquilaDB-Examples/tree/master/MNIST_example)**_
 
 
