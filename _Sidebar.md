@@ -12,8 +12,8 @@
 
 [Search text by its meaning](https://github.com/a-mma/AquilaDB/wiki/Semantic-Text-Retrieval)
 
-[Toy Google reverse image search](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)
-# Concepts
+[Build a toy Google reverse image search](https://github.com/a-mma/AquilaDB/wiki/Multi-Model-Search)
+# Core Concepts
 [Neural Information Retrieval](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)
 
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
