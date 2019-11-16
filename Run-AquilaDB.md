@@ -1,5 +1,3 @@
-# Run AquilaDB
-
 To deploy and run AquilaDB, run in terminal:
 
 ```
