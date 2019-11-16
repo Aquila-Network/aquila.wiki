@@ -92,6 +92,3 @@ method getNearest (Object matrix_in, int k_in)
 
 ## Node JS
 [(Development in progres)](https://github.com/a-mma/AquilaDB-NodeJS)
-
-
-**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Get-started-with-AquilaDB)**
