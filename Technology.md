@@ -23,4 +23,4 @@ The vector store manages the storage and fast k-NN retrieval of latent vectors. 
 
 Finally, the Peer manager manages the AquilaDB cluster in a decentralized network for index replication and load balancing. This module is in the very basic stage of development as of now. It would rely on IPFS and libp2p libraries for implementation.
 
-**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)**
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)**
