@@ -18,4 +18,4 @@ Video:
 Slides: [<img alt="introduction to Neural Information retrieval with AquilaDB" src="https://user-images.githubusercontent.com/19545678/68539883-f56ddf00-03af-11ea-8ed6-6b6d43c6d510.png" width="300" />](http://bit.ly/faya-slideshare)
 
 
-**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)**
+**[Next >>](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)**
