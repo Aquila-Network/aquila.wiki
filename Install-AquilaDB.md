@@ -1,4 +1,3 @@
-# Install AquilaDB
 ## AquilaDB Server
 ### from dockerhub
 AquilaDB docker image builds are automated at [ammaorg/aquiladb dockerhub repository](https://hub.docker.com/r/ammaorg/aquiladb/tags). You will find three types of labels over there: latest, bleeding and release-v\*.
