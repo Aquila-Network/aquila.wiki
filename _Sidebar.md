@@ -2,7 +2,7 @@
 # How-To Guides
 [Install AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Install-AquilaDB)
 
-[Modify default Configuration](https://github.com/a-mma/AquilaDB/wiki/Default-Configuration)
+[Modify default Configuration](https://github.com/a-mma/AquilaDB/wiki/Modify-Default-Configuration)
 
 [Run AquilaDB](https://github.com/a-mma/AquilaDB/wiki/Run-AquilaDB)
 # Tutorials
