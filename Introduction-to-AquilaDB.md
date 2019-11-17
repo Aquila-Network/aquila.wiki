@@ -1,0 +1,1 @@
+**Page moved to [this location](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-hands-on-with-MNIST-dataset)**
