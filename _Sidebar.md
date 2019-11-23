@@ -19,6 +19,8 @@
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
 # References
 [Client API reference](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)
+
+[Benchmarks](https://github.com/a-mma/AquilaDB/wiki/Benchmarks)
 # Support
 [![discord chatroom for discussions](https://www.freeiconspng.com/minicovers/flat-discord-material-like-icon--2.png)](https://discord.gg/5YP7zHS)**Chat with developers and community members**
 # Metadata
