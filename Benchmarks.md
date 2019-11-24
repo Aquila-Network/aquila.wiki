@@ -10,4 +10,4 @@ Below is the benchmarks done for AquilaDB
 * A single document is sent to DB on each communication
 
 ### Benchmark results
-![AquilaDBBenchmark](https://user-images.githubusercontent.com/19545678/69483463-b0d15180-0e4d-11ea-964e-756b72cb1f1c.png)
+![aquiladb benchmark](https://user-images.githubusercontent.com/19545678/69490359-b14d0500-0eac-11ea-8028-488b3aff2749.png)
