@@ -17,6 +17,8 @@
 [Neural Information Retrieval](https://github.com/a-mma/AquilaDB/wiki/Neural-Information-retrieval)
 
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
+
+[Replication and Sharding](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-Replication)
 # References
 [Client API reference](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)
 
