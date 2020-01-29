@@ -18,7 +18,7 @@
 
 [AquilaDB Architecture](https://github.com/a-mma/AquilaDB/wiki/Technology)
 
-[Replication and Sharding](https://github.com/a-mma/AquilaDB/wiki/AquilaDB-Replication)
+[Replication and Sharding](https://github.com/a-mma/AquilaDB/wiki/AquilaDB---Couch-Replication)
 # References
 [Client API reference](https://github.com/a-mma/AquilaDB/wiki/Client-API-reference)
 
